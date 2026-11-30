@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-void f(int i,string from,string to,string other)
+void f(int i,string from,string to,string other)//1到i的盘子
 {
     if(i==1)
     {
